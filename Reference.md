@@ -1,4 +1,4 @@
-# Configurations
+### Configurations
 
 ```
 host=""
@@ -9,7 +9,7 @@ restore_options="--archive --hard-links --acls --xattrs --compress --verbose --h
 check_root=false
 ```
 
-# Normal Mode
+### Normal Mode
 
 ```
 backup() {

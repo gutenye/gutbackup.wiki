@@ -1,2 +1,2 @@
-[[Reference]]
-[[Server Mode]]
+- [[Reference]]
+- [[Server Mode]]
