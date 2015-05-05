@@ -1,9 +1,9 @@
-### Configurations
+### Options
 
 ```
-host=""
-dir=/backup
-src=/
+from="/"
+to="/backup"
+conf="$to/conf"
 backup_options="--archive --hard-links --acls --xattrs --compress --verbose --human-readable -P --stats --del --delete-excluded --recursive --super"
 restore_options="--archive --hard-links --acls --xattrs --compress --verbose --human-readable -P --stats"
 check_root=false
